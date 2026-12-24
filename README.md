@@ -1,4 +1,4 @@
-# PSR-15 (HTTP Server Request Handlers) Bridge
+# PSR-15 Bridge
 
 [![Latest Version on Packagist][ico-version]][link-packagist]
 [![Software License][ico-license]][link-license]
@@ -6,7 +6,7 @@
 [![Coverage Status][ico-coverage]][link-coverage]
 [![Total Downloads][ico-downloads]][link-downloads]
 
-Converts [PSR-15](https://www.php-fig.org/psr/psr-15) packages to [Zapheus](https://roug.in/zapheus/) middleware and request handlers and vice versa with its own PSR-15 implementation.
+Converts [PSR-15](https://www.php-fig.org/psr/psr-15) (HTTP Server Request Handlers) packages to [Zapheus](https://roug.in/zapheus/) middleware and request handlers and vice versa with its own PSR-15 implementation.
 
 ## Installation
 
