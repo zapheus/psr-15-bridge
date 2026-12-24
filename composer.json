@@ -15,10 +15,11 @@
   ],
   "require":
   {
-    "php": ">=7.0.0",
+    "php": ">=7.2.0",
     "psr/http-server-handler": "~1.0",
     "psr/http-server-middleware": "~1.0",
-    "zapheus/zapheus": "~0.1"
+    "zapheus/psr-07-bridge": "dev-master",
+    "zapheus/zapheus": "dev-master"
   },
   "require-dev":
   {
