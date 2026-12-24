@@ -70,6 +70,24 @@ class HandlerTest extends Testcase
     /**
      * @return void
      */
+    public function test_passed_if_handler_is_invoked()
+    {
+        $request = new ServerRequest(array('REQUEST_METHOD' => 'GET', 'REQUEST_URI' => '/', 'SERVER_NAME' => 'localhost', 'SERVER_PORT' => '80'));
+
+        $handler = $this->self;
+
+        $response = $handler($request);
+
+        $expect = 'Hello world';
+
+        $actual = (string) $response->getBody();
+
+        $this->assertEquals($expect, $actual);
+    }
+
+    /**
+     * @return void
+     */
     protected function doSetUp()
     {
         $this->self = new Handler(array(new PsrMiddleware), new PsrHandler);

@@ -80,6 +80,22 @@ class DispatcherTest extends Testcase
     /**
      * @return void
      */
+    public function test_passed_if_array_of_middlewares_is_pushed()
+    {
+        $dispatcher = new Dispatcher;
+
+        $dispatcher->push(array(new PsrMiddleware, new SampleMiddleware));
+
+        $expect = 2;
+
+        $actual = count($dispatcher->getStack());
+
+        $this->assertEquals($expect, $actual);
+    }
+
+    /**
+     * @return void
+     */
     protected function doSetUp()
     {
         $this->self = new Dispatcher(array(new PsrMiddleware, new SampleMiddleware));
