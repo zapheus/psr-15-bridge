@@ -1,6 +1,6 @@
 {
   "name": "zapheus/psr-15-bridge",
-  "description": "PSR-15 bridge for Zapheus framework.",
+  "description": "PSR-15 bridge for Zapheus.",
   "keywords": ["bridge", "container", "psr-15", "zapheus"],
   "homepage": "https://zapheus.github.io/psr-bridge/",
   "license": "MIT",
